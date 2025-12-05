@@ -1,2 +1,2 @@
 console.log("hello world! I'm Karina")
-console.log("hello world! I'm Karina and i will hit Daniil")
+console.log("hello world! I'm Karina and i love Daniil")
